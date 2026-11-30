@@ -6,20 +6,20 @@ build-commands:
     --prefix=${FLATPAK_DEST} "pikepdf" --no-build-isolation
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/05/3b/aab6728cae887456f409b4d75e8a01856e4f04bd510de38052a47768b680/lxml-6.1.1.tar.gz
-    sha256: ba96ae44888e0185281e937633a743ea90d5a196c6000f82565ebb0580012d40
+    url: https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz
+    sha256: 6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6
     x-checker-data:
       type: pypi
       name: lxml
   - type: file
-    url: https://files.pythonhosted.org/packages/81/f4/786a14218d80727e357d935ed94830090a8bc28eb4a7732ed1b4352f0b43/pikepdf-10.11.0.tar.gz
-    sha256: 4bebc59ac74411064e7c97a4036174023e22ccbecd22b78750ab76551eb38988
+    url: https://files.pythonhosted.org/packages/53/72/c24b3ec06ffee46759d35dbcb4e0db1bdf6107cd81d7f19affbaa0c1d0f6/pikepdf-10.18.3.tar.gz
+    sha256: c62ffdbbbfe8739272fe1158e9f13c403acb53e468425a479fc925781c11f63a
     x-checker-data:
       type: pypi
       name: pikepdf
   - type: file
-    url: https://files.pythonhosted.org/packages/1c/3d/bb7fca845737cf9d7dbde16ed1843984665ff2e0a518f5db43e77ec540b9/pillow-12.3.0.tar.gz
-    sha256: 3b8182a766685eaa002637e28b4ec8d6b18819a0c71f579bf0dbaa5830297cce
+    url: https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz
+    sha256: cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510
     x-checker-data:
       type: pypi
       name: pillow
