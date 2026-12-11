@@ -2,8 +2,8 @@ name: qpdf
 buildsystem: cmake-ninja
 builddir: true
 sources:
-  - url: https://github.com/qpdf/qpdf/releases/download/v12.3.2/qpdf-12.3.2.tar.gz
-    sha256: 6cba2f9f2cd887d905faeb99e0e51a307b217920d1bbf3e9cfbb2e8178a2deda
+  - url: https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.tar.gz
+    sha256: c65364f01a47bdbbe3347288fcb47974138192b780827ef815fc677429733563
     type: archive
     x-checker-data:
       type: anitya
