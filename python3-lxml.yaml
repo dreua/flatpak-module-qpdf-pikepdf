@@ -6,8 +6,8 @@ build-commands:
     --prefix=${FLATPAK_DEST} "lxml" --ignore-installed --no-build-isolation
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/05/3b/aab6728cae887456f409b4d75e8a01856e4f04bd510de38052a47768b680/lxml-6.1.1.tar.gz
-    sha256: ba96ae44888e0185281e937633a743ea90d5a196c6000f82565ebb0580012d40
+    url: https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz
+    sha256: 6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6
     x-checker-data:
       type: pypi
       name: lxml
