@@ -6,14 +6,14 @@ build-commands:
     --prefix=${FLATPAK_DEST} "pikepdf" --no-build-isolation
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/23/ad/28ecd7cb894d172f3c9c80a075eeeb2017ac62e3632cee05a5f9493547eb/lxml-6.1.3.tar.gz
-    sha256: 45222d94ddd511536f3b2f7d9deae3b2339b4ce0f075f1ca25703b07cad9dd21
+    url: https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz
+    sha256: 6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6
     x-checker-data:
       type: pypi
       name: lxml
   - type: file
-    url: https://files.pythonhosted.org/packages/3b/03/b6e74f4e6c2dda1f0afa0a98fff902cab6c24c38e6eb6324f27d8cf1d5ab/pikepdf-10.18.2.tar.gz
-    sha256: b32ee8b0ffe606059dbf3386ebe1dae6e2601098277e22e8c75c2ee982436b43
+    url: https://files.pythonhosted.org/packages/77/34/6a43da9e56797e7dfbcb34e4beafe55d9ee5e8b303e5234dd90c78896472/pikepdf-10.18.5.tar.gz
+    sha256: 748c9371412034c9b1c3f4306014c7e2b95582b724d2f8ff05a0e2c848d05681
     x-checker-data:
       type: pypi
       name: pikepdf
